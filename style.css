@@ -57,3 +57,23 @@ footer {
   font-family: "Courier New", monospace;
   color: #00ff00;
 }
+.navbar {
+  background-color: #000000;
+  border: 4px ridge #00ffff;
+  text-align: center;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.navbar a {
+  color: #ffff00;
+  font-family: "Courier New", monospace;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 0 20px;
+}
+
+.navbar a:hover {
+  color: #ff00ff;
+  background-color: #00ffff;
+}
