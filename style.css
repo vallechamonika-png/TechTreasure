@@ -1,0 +1,59 @@
+body {
+  font-family: "Comic Sans MS", "Comic Sans", cursive;
+  background-color: #000080;
+  color: #ffff00;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+  border: 4px ridge #00ffff;
+  background-color: #000000;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-family: "Courier New", monospace;
+  color: #ff00ff;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  text-shadow: 3px 3px #00ffff;
+}
+
+h2 {
+  color: #00ffff;
+  border-bottom: 3px dotted #ff00ff;
+}
+
+main {
+  max-width: 750px;
+  margin: 0 auto;
+  background-color: #c0c0c0;
+  color: #000000;
+  border: 4px outset #ffffff;
+  padding: 20px;
+}
+
+main h2 {
+  color: #000080;
+}
+
+.post {
+  border: 3px groove #000080;
+  background-color: #ffffff;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+a {
+  color: #0000ee;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-family: "Courier New", monospace;
+  color: #00ff00;
+}
